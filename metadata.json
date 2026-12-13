@@ -1,0 +1,6 @@
+{
+  "name": "ConnectHub",
+  "description": "A full-stack social networking platform with real-time messaging, interactive feeds, user profiles, notifications, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
